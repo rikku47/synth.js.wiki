@@ -1,0 +1,1 @@
+An oscillator is a basic analog or digital signal which produce through a sine wave a tone.
